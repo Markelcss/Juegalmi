@@ -1,0 +1,106 @@
+
+h2 
+{
+    color: black;
+    background-color: #efa2a2;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    height: 40px;
+    border-bottom: dashed 1px black;
+    border-top: dashed 1px black;
+    text-align: center;
+    width: 100%;
+}
+
+main
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#formulario {
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(-45deg, #3c1ec5, #23d5ab, #2E8B57);
+    background-size: 400% 400%;
+    animation: gradient-animation 15s ease infinite;
+    border-radius: 18px;
+    box-shadow: 0 8px 32px rgba(44,44,44,0.18);
+    padding: 40px 32px 32px 32px;
+    width: 420px;
+    min-height: 350px;
+    border: 2px solid #3c1ec5;
+}
+@keyframes gradient-animation {
+    0%
+    {background-position:0% 50%;
+    }
+    50%
+    {
+        background-position:100% 50%;
+    }
+    100%
+    {
+        background-position:0% 50%;
+    }
+
+}
+
+.parformulario
+{
+    display: flex;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.parformulario label
+{
+flex-basis: 120px;
+text-align: right;
+padding-right: 15px;  
+}
+
+.parformulario input
+{
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-left: 8px;
+}
+
+.parformulario select {
+    flex-grow: 1;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-left: 8px;
+    border: 1px solid #ccc;
+}
+
+.boton{
+    background: #3c1ec5;
+    color: #fff;
+    border: none; 
+    border-radius: 8px;
+    padding: 10px 0;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 18px;
+    transition: background 0.2s;
+}
+.boton:hover {
+    background: #2E8B57;
+}
+#mensajeAlerta, #mailError
+{
+    display: none;
+    background-color: #f44336;
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 5px;
+
+}

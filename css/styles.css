@@ -1,0 +1,145 @@
+* 
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+
+body
+{
+    background-color: #cbe7f1;
+    padding-bottom: 60px;
+}
+
+/* *************************************************COLOR H2******************************************************* */
+
+h2
+{
+    color: #0b6783;
+    position: center;
+    text-align: center;
+    background-color: antiquewhite;
+    width: 300px;
+    border-top: solid 10px;
+    border-left: dotted 1px;
+    border-right: dotted 1px;
+    border-bottom: dotted 1px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    border-radius: 25px;
+    border-style:ridge;
+}
+
+a {
+    display: block;
+}
+
+h1{
+    margin: 25px;
+    text-align: center;
+    color: #25809c;
+    font-family: "Tagesschrift", system-ui;
+    font-weight: 400px;
+    font-size: 150px;
+    font-style: normal;
+    margin-left: auto;
+    margin-right: auto;
+    float: center;
+}
+
+.Imagenes
+{
+    text-align: center;
+}
+
+/* PIE DE PÁGINA */
+footer{
+    background-color: #999;
+    width: 100%;
+    text-align: center;
+    height:50px;
+    margin-top:5px;
+    position: fixed;
+    bottom:0px;
+}
+
+footer > a
+{
+    display: inline-block;
+    margin-left:5%;
+    margin-top: 20px;
+    position:relative;
+    text-decoration: none;
+    color:white;
+}
+.Juego{
+    border: 1px solid black;
+    margin: auto;
+    width: 800px;
+    padding: 7px;
+}
+
+figure, .Juego img
+{
+    margin: 10px;
+    display: block;
+    width: 300px;
+    height: 300px;
+}
+.Juego h3
+{
+   margin-bottom: 6px;
+}
+
+.Juego div
+{
+    margin-top: 20px;
+    display: block;
+    border-top: solid 7px rgb(94, 230, 146);
+    border-left: dotted 5px rgb(94, 230, 146);
+    border-right: dotted 5px rgb(94, 230, 146);
+    border-bottom: dotted 5px rgb(94, 230, 146);
+    border-radius: 20px;
+    width: 300px;
+    height: 70px;
+    margin-left: auto;
+    margin-right: auto;
+}
+header {
+    background-color: black;
+    height: 200px;
+}
+
+header img {
+    width: 150px;
+    height: 150px;
+}
+
+#logo, #logo2
+{
+    float: left;
+}
+
+
+header p {
+    color: white;
+    clear: left;
+    display: block;
+    text-align: center;
+    font-style: normal;
+    font-size: 40px;
+
+}
+#logo3 {
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 200px;
+    height: 200px;
+    align-content: center;
+}

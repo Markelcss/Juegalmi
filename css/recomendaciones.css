@@ -1,0 +1,54 @@
+h2{
+color:black;
+background-color: red;
+margin-top: 10px;
+margin-bottom: 10px;
+height: 40px;
+border-bottom: dashed 1px black;
+border-top: dashed 1px black;
+text-align:center;
+}
+table, th, td
+{
+    border: 1px, solid black;
+    margin: 10px;
+    padding: 10px;
+    border-collapse: collapse;
+}
+
+th{
+    text-align: center;
+    background-color: #1f14c2;
+    color: white;
+}
+.iconocompra{
+    width: 50px;
+    height: 50px;
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 15px;
+    background-color:blue;
+    opacity: 0.6;
+    transition: 1s;
+}
+
+.iconocompra:hover{
+    opacity: 1;
+    box-shadow: 1px 1px 25px 10px #888888;
+}
+tfoot tr, tfoot td{
+    border: 0px solid black;
+    color: black;
+    font-size: italic;
+}
+tbody tr:nth-child(even){
+    background-color: #c7f4c3;
+}
+tbody tr:nth-child(odd){
+    background-color: green;
+    color: white
+}
+img{
+    width: 300px;
+    height: 300px;
+}

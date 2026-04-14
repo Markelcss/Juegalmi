@@ -1,0 +1,171 @@
+*
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+body
+{
+    padding-bottom: 60px;
+    background-color: rgb(160, 202, 202);
+}
+
+header
+{
+    display: flex;
+    background-color: green;
+    height: 320px;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+
+}
+
+h1{
+    margin: 25px;
+    text-align: center;
+    color: #25809c;
+    font-family: "Tagesschrift", system-ui;
+    font-weight: 400px;
+    font-size: 150px;
+    font-style: normal;
+    margin-left: auto;
+    margin-right: auto;
+    flex-basis: 50%;
+    margin-left: 10px;
+}
+#primerafilaencabezado
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+
+}
+ header img
+{
+    width: 150px;
+    height: 150px;
+    flex-basis: 25%;
+    margin-left: 100px;
+    margin-right: 100px;
+    
+}
+header p
+{
+    margin-left: auto;
+    flex-basis: 100%;
+    color: #25809c;
+    clear: left;
+    display: block;
+    text-align: center;
+    font-style: normal;
+    font-size: 20px;
+}
+
+footer {
+    background-color: #1d616d;
+    width: 100%;
+    text-align: center;
+    height: 50px;
+    margin-top:5px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    justify-content: space-between;
+    padding-left: 10%;
+    padding-right: 10%;
+    box-sizing: border-box;
+}
+
+footer > a {
+    display: inline-block;
+    margin: 15px;
+    position: relative;
+    text-decoration:none;
+    color: white;
+    font-size: 15px;
+    margin-right: 50px;
+
+}
+nav{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #333;
+}
+.menunivel1{
+    display: flex;
+    align-items: center;
+    width: 100%;
+
+}
+.menunivel1 li{
+    list-style: none;
+    cursor:pointer;
+    padding: 5px;
+    flex:1;
+    text-align: center;
+}
+
+.menunivel1 li:hover
+{
+    background-color:red;
+}
+
+.menunivel1 li > a{
+    text-decoration: none;
+    color: white;
+    font-style: bold;
+    display: block;
+}
+.menunivel1 .activo{
+    background-color: #a6e1f6;
+}
+.menunivel1 .activo a{
+    color:black;
+}
+
+.Imagenes
+{
+    text-align: center;
+}
+
+.Juego{
+    border: 1px solid black;
+    margin: auto;
+    width: 800px;
+    padding: 7px;
+    display: inline-block;
+}
+
+figure, .Juego img
+{
+    margin: 10px;
+    display: block;
+    width: 300px;
+    height: 300px;
+}
+
+.Juego h3
+{
+   margin-bottom: 6px;
+}
+
+.Juego div
+{
+    margin-top: 20px;
+    display: block;
+    border-top: solid 7px rgb(94, 230, 146);
+    border-left: dotted 5px rgb(94, 230, 146);
+    border-right: dotted 5px rgb(94, 230, 146);
+    border-bottom: dotted 5px rgb(94, 230, 146);
+    border-radius: 20px;
+    width: 300px;
+    height: 70px;
+    margin-left: auto;
+    margin-right: auto;
+}
