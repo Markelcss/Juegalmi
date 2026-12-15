@@ -1,5 +1,9 @@
 <?php
-isset_start();
+session_start();
+if (!isset($_SESSION['usuario'])) {
+    header("Location: login.php");
+    exit;
+}
 include_once 'bbdd.php';
 $idJuego = isset($_GET['id']) ? (int)$_GET['id'] : 0;
 if ($idJuego > 0) {
